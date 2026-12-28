@@ -1,2 +1,4 @@
 ## Title: CathedralMoment
+## Notes: plays the old Warcraft soundtrack musical moment "Sacred 02" when entering the Cathedral Square in Stormwind
+## Version: 0.1
 CathedralMoment.lua
