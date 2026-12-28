@@ -5,17 +5,21 @@ local lastPlayed = nil
 -- 5 minutes
 local cooldown = 300
 
+
 local function OnEvent(self, event, ...)
     if GetSubZoneText() == "Cathedral Square" then
         local now = GetTime()
-        print("WELCOME TO THE CATHEDRAL SQUARE MOTHAFUCKAAAA")
-        if lastPlayed == nil or now - lastPlayed >= cooldown then
+        if (lastPlayed == nil) or (now - lastPlayed >= cooldown) then
             -- I found out that it exists as a music file under the ID 53251 per wago.tools
-            -- Also, using PlayMusic() instead of PlaySound() should handle all the song transition stuff
-            -- that I thought I would have to do
+            -- So I can use PlayMusic() instead of PlaySound() to handle all the song transition stuff
             PlayMusic(53251)
             lastPlayed = now
 
+            -- prevents the song from looping and hands back music control
+            -- Sacred 02 is approximately 19.096 seconds long
+            C_Timer.After(19.096, function()
+                StopMusic()
+            end)
         end
     end
 end
