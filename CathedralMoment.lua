@@ -6,4 +6,5 @@ end
 
 local frame = CreateFrame("Frame")
 frame:RegisterEvent("ZONE_CHANGED")
+frame:RegisterEvent("PLAYER_ENTERING_WORLD")
 frame:SetScript("OnEvent", OnEvent)
