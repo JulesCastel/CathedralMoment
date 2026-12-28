@@ -5,6 +5,5 @@ local function OnEvent(self, event, ...)
 end
 
 local frame = CreateFrame("Frame")
-frame:RegisterEvent("ZONE_CHANGED")
-frame:RegisterEvent("PLAYER_ENTERING_WORLD")
+frame:RegisterEvent("ZONE_CHANGED_INDOORS")
 frame:SetScript("OnEvent", OnEvent)
