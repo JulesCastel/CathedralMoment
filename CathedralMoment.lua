@@ -3,6 +3,7 @@
 local function OnEvent(self, event, ...)
     if GetSubZoneText() == "Cathedral Square" then
         print("WELCOME TO THE CATHEDRAL SQUARE MOTHAFUCKAAAA")
+        PlaySound(SOUNDKIT.READY_CHECK)
     end
 end
 
