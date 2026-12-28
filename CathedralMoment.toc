@@ -1,3 +1,2 @@
-## Interface: 16001
 ## Title: CathedralMoment
 CathedralMoment.lua
